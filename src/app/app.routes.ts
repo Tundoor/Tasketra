@@ -7,6 +7,7 @@ import { Stale } from './pages/stale/stale';
 import { Unsuccessful } from './pages/unsuccessful/unsuccessful';
 import { Starred } from './pages/starred/starred';
 import { Applications } from './pages/applications/applications';
+import { Profile } from './pages/profile/profile';
 
 export const routes: Routes = [
     { path: '', component: LandingPage },
@@ -17,4 +18,5 @@ export const routes: Routes = [
     { path: 'unsuccesful', component: Unsuccessful },
     { path: 'starred', component: Starred },
     { path: 'all', component: Applications },
+    { path: 'profile', component: Profile }
 ];

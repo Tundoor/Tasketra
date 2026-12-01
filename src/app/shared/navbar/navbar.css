@@ -27,9 +27,15 @@
     cursor: pointer;
     transition: color 0.5s 200ms;
     transition: font-size 0.5s 200ms;
+    text-decoration: none;
 }
 
 .nav-link:hover {
     color: white;
     font-size: 1.2rem;
+}
+
+.profile-img {
+    cursor: pointer;
+    margin-right: 2rem;
 }
