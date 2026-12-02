@@ -1,0 +1,81 @@
+.main {
+    width: 100%;
+    height: 100vh;
+    background-color: #44544E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-div {
+    background-color: #F4F4F4;
+    width: 30%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-items: center;
+    border-radius: 20px;
+}
+
+.reg-sect {
+    margin-bottom: 2rem;
+}
+
+.header {
+    color: #799087;
+}
+
+.button-div p {
+    color: #799087;
+}
+
+.button-div a {
+    font-weight: 800;
+    color: #799087;
+}
+
+.continue-with-div {
+    color: #799087;
+}
+
+/* Form Inputs CSS */
+
+.input-div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+input {
+    height: 40px;
+    width: 250px;
+    background-color: transparent;
+    border-color: #799087;
+    color: #79908781;
+    border: none;
+    border-bottom: 2px solid #799087;
+    margin-left: 10px;
+}
+
+input::placeholder {
+     color: #79908781;
+}
+
+/* Footer CSS */
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-div{
+    display: flex;
+    margin-top: 1rem;
+}
+
+.btn-div div{
+    margin-right: 2rem;
+    margin-left: 2rem;
+}
