@@ -1,0 +1,189 @@
+.main {
+    width: 100%;
+    height: 100vh;
+    background-color: #44544E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-div {
+    background-color: #F4F4F4;
+    width: 30%;
+    height: 78%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-items: center;
+    border-radius: 20px;
+}
+
+.reg-div-main {
+    width: 100%;
+}
+.reg-sect {
+    margin-bottom: 2rem;
+}
+
+.header {
+    color: #799087;
+    margin-top: 3rem;
+    margin-left: 4rem;
+}
+
+.button-div p {
+    color: #799087;
+}
+
+.button-div a {
+    font-weight: 800;
+    color: #799087;
+}
+
+.continue-with-div {
+    color: #799087;
+}
+
+/* Form Inputs CSS */
+
+.form-fields {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input-div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #799087;
+}
+.name {
+    height: 40px;
+    width: 250px;
+    background-color: transparent;
+    border-color: #799087;
+    color: #79908781;
+    border: none;
+    margin-left: 10px;
+}
+
+.pswd {
+    width: 220px;
+}
+
+input::placeholder {
+     color: #79908781;
+}
+
+input:focus {
+     border: none;
+     outline: none;
+     color: #44544E;
+}
+
+/* Button CSS */
+
+.button-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-items: center;
+}
+
+.button-div p{
+    margin-top: 0.5rem;
+    font-size: small;
+}
+
+.button-div a {
+   text-decoration: none;
+   transition: font-size 0.5s 200ms;
+}
+
+.button-div a:hover{
+    font-size: medium;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.forgot-pswd-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 4rem;
+    color: #799087;
+}
+
+.remember-me-div input {
+    margin-right: 0.5rem;
+}
+
+.forgot-pswd h1{
+    font-size: medium;
+    font-weight: 500;
+}
+
+.forgot-pswd h1:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.see-pswd {
+    cursor: pointer;
+}
+
+.register-btn {
+    width: 230px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    color: #F4F4F4;
+    font-size: large;
+    background-color: #799087;
+    margin-top: 1.2rem;
+    transition: background-color 0.3s 200ms;
+}
+
+.register-btn:hover {
+    cursor: pointer;
+    background-color: #44544E;
+
+}
+/* Footer CSS */
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: -0.5rem;
+}
+
+.btn-div{
+    display: flex;
+    margin-top: 1rem;
+}
+
+.btn-div div{
+    margin-right: 2rem;
+    margin-left: 2rem;
+}
+
+.btn-div div:hover {
+    cursor: pointer;
+}
+
+.continue-with-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.continue-with-div span {
+    display: inline-block;
+    width: 90px;
+    height: 1px;
+    background-color: #999;
+}

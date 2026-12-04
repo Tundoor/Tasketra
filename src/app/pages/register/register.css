@@ -97,6 +97,7 @@ input:focus {
 }
 
 .button-div a {
+   text-decoration: none;
    transition: font-size 0.5s 200ms;
 }
 
@@ -123,6 +124,11 @@ input:focus {
     background-color: #44544E;
 
 }
+
+.see-pswd {
+    cursor: pointer;
+}
+
 /* Footer CSS */
 
 .footer {
