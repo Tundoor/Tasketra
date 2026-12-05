@@ -40,3 +40,36 @@
     margin-top: 25px;
     font-size: 1.5rem;
 }
+
+/* Bottom half of the homepage */
+
+.stats-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+.stat-div {
+    box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.20);
+    border-radius: 15px;
+    margin-right: 5rem;
+    margin-left: 5rem;
+    padding: 2.5rem;
+    width: 300px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.stat-div h1 {
+    font-size: 5rem;
+    color: #799087;
+}
+
+.stat-div p {
+    color: #79908770;
+}
