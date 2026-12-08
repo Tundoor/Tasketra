@@ -1,1 +1,40 @@
-<p>filter-utility works!</p>
+<div class="filter-utility-div">
+    <div class="logo-div">
+        <h1>Tasketra</h1>
+    </div>
+    <div class="search-bar-div">
+        <input type="text" class="search..." placeholder="Search">
+    </div>
+    <div class="filtering-logic">
+        <button class="sort-by-date-btn"><img></button>
+        <button class="sort-by-alphabet-btn"><img></button>
+
+        <!-- Sort applications by their current outcome -->
+        <select class="sort-by-outcome">
+            <option value="" disabled selected>Outcome</option>
+            <option value="Pending">Pending</option>
+            <option value="Offer_received">Offer received</option>
+            <option value="Offer_accepted">Offer accepted</option>
+            <option value="Offer_declined">Offer declined</option>
+            <option value="Rejected">Rejected</option>
+            <option value="Withdrawn">Withdrawn</option>
+            <option value="Position_cancelled">Position cancelled</option>
+            <option value="Position_filled">Position filled</option>
+            <option value="No_Response">No Response</option>
+            <option value="On_Hold">On Hold</option>
+        </select>
+
+       <!-- Sort applications by their current stage -->
+        <select class="sort-by-stage" place>
+            <option value="" disabled selected>Stage</option>
+            <option value="Applied">Applied</option>
+            <option value="Under_Review">Under Review</option>
+            <option value="Promising">Promising</option>
+            <option value="Interviewing">Interviewing</option>
+            <option value="Final_Stage">Final Stage</option>
+            <option value="Offer_Recieved">Offer Recieved</option>
+            <option value="Rejected">Rejected</option>
+            <option value="Withdrawn">Withdrawn</option>
+        </select>
+    </div>
+</div>
